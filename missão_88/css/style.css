@@ -1,0 +1,35 @@
+.grid-container{
+    display: grid;
+    /* grid-template-columns: 33.3% 33.3% 33.3%; */
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3,1fr);
+    width: 70%;
+    height: 600px;
+    margin: auto;
+    gap: 20px; /*espaço entre as células (div)*/
+}
+
+.russia {background-color: #fff4a34b;}
+.islandia {background-color:rgba(0,121,69,0.1);}
+.marrocos{background-color: cadetblue;opacity: 0.2;}
+.japao{background-color: red;}
+.canada{background-color: blueviolet;}
+.espanha{background-color:pink ;}
+.islovenia{background-color: chartreuse;}
+.argentina{background-color: aqua;}
+.chile{background-color: chocolate;}
+.india{background-color: azure;}
+.tailandia{background-color: coral;}
+
+.pais{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.pais.hover {
+transform: scale(1.1); /*aumentar o tamanho da div ao passar o  mouse*/
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0,2); /*adicionaruma sombra para destacar a div*/
+opacity: 0.5; / /*aumentar a capacidade para destacar a div*/
+
+}
